@@ -9,9 +9,17 @@
 [![PulseSync SDK](https://img.shields.io/badge/PulseSync-Addon%20SDK-121212?style=flat-square&logoColor=1db954)](https://pulsesync.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-React%20%2B%20Vite-181818?style=flat-square&logo=typescript&logoColor=3178c6)](https://www.typescriptlang.org/)
 
-[Возможности](#-возможности) • [Установка](#-установка) • [Настройки](#-настройки) • [Разработка](#-разработка-и-сборка)
+[Возможности](#-возможности) • [Скриншот](#-скриншот) • [Установка](#-установка) • [Настройки](#-настройки) • [Разработка](#-разработка-и-сборка)
 
 </div>
+
+---
+
+## 📸 Скриншот
+
+<p align="center">
+  <img src="./docs/preview.png" alt="Spotify Design for Yandex Music screenshot" width="100%" />
+</p>
 
 ---
 
