@@ -18,7 +18,7 @@
 ## 📸 Скриншот
 
 <p align="center">
-  <img src="./docs/preview.png" alt="Spotify Design for Yandex Music screenshot" width="100%" />
+  <img src="./docs/screenshot.png" alt="Spotify Design for Yandex Music screenshot" width="100%" />
 </p>
 
 ---
